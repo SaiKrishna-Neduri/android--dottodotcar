@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Custom colors for the game - Black and Orange theme -->
+    <color name="accent_color">#FF6B35</color>
+    <color name="accent_dark">#E55A2B</color>
+    <color name="game_background">#FFFFFF</color>
+    <color name="canvas_background">#FFFFFF</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#666666</color>
+    <color name="button_primary">#FF6B35</color>
+    <color name="button_secondary">#000000</color>
+    <color name="button_gray">#333333</color>
+</resources>

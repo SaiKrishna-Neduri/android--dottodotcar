@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dot-to-Dot Car Game</string>
+    <string name="clear_drawing">Clear Drawing</string>
+    <string name="check_drawing">Check Drawing</string>
+    <string name="draw">Draw</string>
+    <string name="eraser">Eraser</string>
+    <string name="score">Score: %1$d</string>
+    <string name="instructions">Make another car by joining the dots given in the bottom half.</string>
+    <string name="footer">365 Bumper Activ</string>
+</resources>
